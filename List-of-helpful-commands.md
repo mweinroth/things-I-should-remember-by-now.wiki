@@ -1,5 +1,3 @@
-# List of helpful commands
-
 ## Shell
 
 | Command purpose | Description | Source |
